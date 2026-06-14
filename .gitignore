@@ -1,0 +1,34 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+env/
+ENV/
+
+# Data and training artifacts
+data/
+uploads/
+archive_unreferenced/
+
+# Tesseract model files / local dataset downloads
+tessdata_best/
+
+# Trained model weights and saved models
+htr_model/
+htr_model_overfit/
+htr_model_overfit_debug/
+htr_model_simple_loss_debug/
+*.h5
+
+# Large binary datasets
+*.parquet
+
+# Database
+app.db
+*.sqlite
+
+# IDE files
+.vscode/

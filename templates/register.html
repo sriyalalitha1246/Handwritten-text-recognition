@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Handwritten OCR</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card auth-card">
+        <header class="card__header">
+          <p class="eyebrow">Create account</p>
+          <h1>Start saving OCR history</h1>
+          <p class="subhead">Register once and access results anywhere.</p>
+        </header>
+
+        <form class="auth-form" method="post">
+          <label class="field">
+            <span>Email</span>
+            <input name="email" type="email" required placeholder="you@example.com" />
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input name="password" type="password" required placeholder="Create a password" />
+          </label>
+
+          {% if error %}
+            <p class="form-error">{{ error }}</p>
+          {% endif %}
+
+          <button class="primary" type="submit">Create account</button>
+          <p class="form-footnote">
+            Already have an account? <a href="/login">Sign in</a>
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

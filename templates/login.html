@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Handwritten OCR</title>
+    <link rel="stylesheet" href="/static/css/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card auth-card">
+        <header class="card__header">
+          <p class="eyebrow">Welcome back</p>
+          <h1>Sign in to your account</h1>
+          <p class="subhead">Access your OCR history across devices.</p>
+        </header>
+
+        <form class="auth-form" method="post">
+          <label class="field">
+            <span>Email</span>
+            <input name="email" type="email" required placeholder="you@example.com" />
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input name="password" type="password" required placeholder="••••••••" />
+          </label>
+
+          {% if error %}
+            <p class="form-error">{{ error }}</p>
+          {% endif %}
+
+          <button class="primary" type="submit">Sign in</button>
+          <p class="form-footnote">
+            New here? <a href="/register">Create an account</a>
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
